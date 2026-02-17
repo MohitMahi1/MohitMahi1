@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Mohit Kumar Nayak</h1>
-<h3 align="center">Full Stack Developer | Data Analytics & ML Enthusiast</h3>
+<h3 align="center">Developer | Data Analytics & ML Enthusiast</h3>
+<h4 align="center"><a href="https://mohit-kumar-nayak-portfolio.vercel.app/" target="blank">PORTFOLIO WEBSITE</a></h4>
 
 ---
 
