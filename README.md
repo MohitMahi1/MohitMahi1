@@ -6,8 +6,8 @@
 
 ### 👨‍💻 About Me
 - 🎓 CSE Graduate
-- 💻 Skilled in **Java, Spring Boot, React Native**
-- 📊 Currently learning **Data Science & Machine Learning**
+- 💻 Skilled in **Python, FastAPI, Machine Learning, Deep Learning, LLM**
+- 📊 Currently learning **LangChain, LangGraph, RAG**
 - 🚀 Building real-world scalable apps
 - 🤝 Open to collaboration & internships
 
